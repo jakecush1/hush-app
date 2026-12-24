@@ -16,4 +16,7 @@ enum Theme {
 
     /// Soft motion: one curve for every state change.
     static let motion = Animation.easeInOut(duration: 0.35)
+
+    /// Corners of cards and buttons.
+    static let cornerRadius: CGFloat = 18
 }

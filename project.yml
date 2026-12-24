@@ -93,6 +93,7 @@ targets:
       path: HushApp/Info.plist
       properties:
         CFBundleDisplayName: Hush
+        LSRequiresIPhoneOS: true
         ITSAppUsesNonExemptEncryption: false
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
