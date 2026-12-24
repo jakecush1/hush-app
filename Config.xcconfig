@@ -1,0 +1,23 @@
+// Hush — the one config file.
+//
+// Every target reads these values: bundle identifiers, code signing, the
+// entitlements and (through Info.plist) the Swift code. Change them here and
+// nowhere else, then run `xcodegen generate`.
+//
+// The values below are PLACEHOLDERS. They are enough to build for the
+// simulator. To install on an iPhone, replace them with your own.
+
+// 1. Bundle ID prefix: reverse-DNS of a domain you control, no trailing dot.
+//    The app becomes <prefix>.hush and each extension <prefix>.hush.<Name>.
+HUSH_BUNDLE_ID_PREFIX = com.example
+
+// 2. Team ID: the 10-character ID from developer.apple.com > Membership details.
+HUSH_TEAM_ID = XXXXXXXXXX
+
+// 3. App group: shared storage for the app and its extensions. Must start
+//    with "group." and be registered to your team (Xcode can do this for you).
+HUSH_APP_GROUP = group.$(HUSH_BUNDLE_ID_PREFIX).hush.shared
+
+// Derived from the values above. No need to edit.
+HUSH_APP_BUNDLE_ID = $(HUSH_BUNDLE_ID_PREFIX).hush
+DEVELOPMENT_TEAM = $(HUSH_TEAM_ID)
